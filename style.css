@@ -1,0 +1,26 @@
+h1 {
+    font: bold 36px Arial;
+    color:#84482d;
+    text-align: center;
+}
+
+p {
+    font: 18px Arial;
+    padding: 0.5em;
+    line-height: 1.5;
+    color: #1c1d1f;
+}
+
+div {
+    display: flex;
+    justify-content: space-around;
+    border: #be6841 solid 2px;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+img {
+    border-radius: 15px;
+    box-shadow: 5px 5px 15px #888888;
+    margin: 10px;
+}
